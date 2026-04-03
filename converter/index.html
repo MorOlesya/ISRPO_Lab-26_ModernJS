@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru-Ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Конвертер валют</h1>
+    <div class="container">
+        <input type="number" id="amount" placeholder="Введите число">
+        <select name="selection" id="choice">
+            <option value="EUR" class="eur">Евро (EUR)</option>
+            <option value="USD" class="usd">Доллар (USD)</option>
+        </select>
+        <button id="convertBtn">Конвертировать</button>
+        <h3 id="resultAmount">Ожидание...</h3>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
